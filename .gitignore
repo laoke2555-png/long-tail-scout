@@ -1,0 +1,5 @@
+# Secrets — never commit the real CoinGecko key.
+.env
+# Python bytecode
+__pycache__/
+*.pyc
