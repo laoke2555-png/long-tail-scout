@@ -1,116 +1,129 @@
 {
   "result": {
-    "run_at": "2026-12-09T07:09:33Z",
-    "window_days": 46,
+    "run_at": "2026-12-09T23:19:25Z",
+    "window_days": 44,
     "universe": [
       {
         "id": "solana_Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
         "symbol": "CLAUDIA",
         "name": "CLAUDIA / SOL",
-        "market_cap_usd": 14679554.9815182,
-        "pool_age_days": 63.2
-      },
-      {
-        "id": "solana_cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn",
-        "symbol": "QI",
-        "name": "QI / SOL",
-        "market_cap_usd": 512450.645514962,
-        "pool_age_days": 61.1
-      },
-      {
-        "id": "solana_HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
-        "symbol": "CATE",
-        "name": "CATE / SOL",
-        "market_cap_usd": 19410823.5778114,
-        "pool_age_days": 135.6
+        "market_cap_usd": 12930113.6830272,
+        "pool_age_days": 63.9
       },
       {
         "id": "solana_Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
         "symbol": "MIHAO",
         "name": "mihao / SOL",
-        "market_cap_usd": 2720019.21163459,
-        "pool_age_days": 44.6
-      },
-      {
-        "id": "solana_Cb7ZRgPLhji3Th7htXyKEqbXvNjPpeTvckXuWakBUhXu",
-        "symbol": "BATON",
-        "name": "baton / PUMP",
-        "market_cap_usd": 3418849.39658406,
-        "pool_age_days": 90.4
-      },
-      {
-        "id": "solana_FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza",
-        "symbol": "SPCX",
-        "name": "SPCX / USDC",
-        "market_cap_usd": 14067609.9921146,
-        "pool_age_days": 179.6
-      },
-      {
-        "id": "solana_GjvW8JQSpKG5ogjyD3zozfaeJSShTajS5ZFrexT8L12k",
-        "symbol": "AVA",
-        "name": "AVA / SOL",
-        "market_cap_usd": 7746694.6472447,
-        "pool_age_days": 755.5
-      },
-      {
-        "id": "solana_zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
-        "symbol": "STONK",
-        "name": "STONK / SOL",
-        "market_cap_usd": 42492882.9655514,
-        "pool_age_days": 118.8
-      },
-      {
-        "id": "solana_B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
-        "symbol": "ACT",
-        "name": "ACT / SOL",
-        "market_cap_usd": 11111197.0834357,
-        "pool_age_days": 780.8
+        "market_cap_usd": 2566164.62065048,
+        "pool_age_days": 45.3
       },
       {
         "id": "solana_B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
         "symbol": "SI",
         "name": "SI / NVDAx",
-        "market_cap_usd": 15182624.2470794,
-        "pool_age_days": 78.6
+        "market_cap_usd": 17704453.4520155,
+        "pool_age_days": 79.3
+      },
+      {
+        "id": "solana_HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
+        "symbol": "CATE",
+        "name": "CATE / SOL",
+        "market_cap_usd": 19469902.3993225,
+        "pool_age_days": 136.3
       },
       {
         "id": "solana_AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg",
         "symbol": "STONK",
         "name": "STONK / SOL",
-        "market_cap_usd": 41937415.1861303,
-        "pool_age_days": 126.1
+        "market_cap_usd": 48912553.8734837,
+        "pool_age_days": 126.8
+      },
+      {
+        "id": "solana_A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+        "symbol": "PUNCH",
+        "name": "Punch / SOL",
+        "market_cap_usd": 313404.906545541,
+        "pool_age_days": 307.6
+      },
+      {
+        "id": "solana_Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+        "symbol": "USELESS",
+        "name": "USELESS / SOL",
+        "market_cap_usd": 80935577.9977383,
+        "pool_age_days": 223.0
+      },
+      {
+        "id": "solana_3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD",
+        "symbol": "TRIPLET",
+        "name": "TripleT / SOL",
+        "market_cap_usd": 2761061.66961994,
+        "pool_age_days": 288.6
+      },
+      {
+        "id": "solana_3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL",
+        "symbol": "POIS",
+        "name": "Pois / SOL",
+        "market_cap_usd": 1447636.2870832,
+        "pool_age_days": 440.7
+      },
+      {
+        "id": "solana_58fzJMbX5PatnfJPqWWsqkVFPRKptkbb5r2vCw4Qq3z9",
+        "symbol": "VINE",
+        "name": "VINE / SOL",
+        "market_cap_usd": 6989125.13708762,
+        "pool_age_days": 223.0
+      },
+      {
+        "id": "solana_Fsh341BW29hKREf9tuWqKBXxRSXNV3752E7pgH4LPXqU",
+        "symbol": "GOLD",
+        "name": "GOLD / SOL",
+        "market_cap_usd": 3437242.76981281,
+        "pool_age_days": 171.2
+      },
+      {
+        "id": "solana_Bzc9NZfMqkXR6fz1DBph7BDf9BroyEf6pnzESP7v5iiw",
+        "symbol": "FARTCOIN",
+        "name": "Fartcoin / SOL",
+        "market_cap_usd": 57313758.5290812,
+        "pool_age_days": 782.7
+      },
+      {
+        "id": "solana_HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+        "symbol": "JOB",
+        "name": "JOB / SOL",
+        "market_cap_usd": 3313679.98104485,
+        "pool_age_days": 43.2
+      },
+      {
+        "id": "solana_5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
+        "symbol": "BONK",
+        "name": "Bonk / SOL",
+        "market_cap_usd": 167239775.280953,
+        "pool_age_days": 223.0
       }
     ],
-    "universe_size": 11,
-    "benchmark_sol_final_usd": 588.06,
-    "benchmark_equal_weight_final_usd": 10919.1,
-    "strategy_final_usd": 2170.14,
-    "strategy_total_return_pct": 117.01,
-    "max_drawdown_pct": 54.96,
-    "trades": 8,
+    "universe_size": 14,
+    "benchmark_sol_final_usd": 588.3,
+    "benchmark_equal_weight_final_usd": 50765.06,
+    "strategy_final_usd": 2183.47,
+    "strategy_total_return_pct": 118.35,
+    "max_drawdown_pct": 18.55,
+    "trades": 10,
     "round_trips_won": 1,
-    "round_trips_lost": 2,
+    "round_trips_lost": 3,
     "open_positions_usd": {
-      "solana_cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn": 1241.85,
-      "solana_B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX": 462.29
+      "solana_3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL": 1325.76,
+      "solana_3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD": 427.14
     },
-    "graveyard_down_over_50pct_from_90d_high": 5,
+    "graveyard_down_over_50pct_from_90d_high": 6,
     "fees_pct_per_trade": 0.3,
     "slippage_pct_per_fill": 0.5,
     "note": "Paper simulation on pool-level daily closes from the keyed CoinGecko onchain OHLCV endpoint. Same rule, fees and slippage as the coin backtest. This universe includes tokens that never got listed and pools that crashed 90%+ \u2014 the losers the listed-coins backtest cannot see. Remaining bias, stated plainly: it still conditions on pools trending or new right now; pools that already vanished from both lists are not in it. The window is the shortest pool history in the universe, not a full 90 days.",
     "universe_kind": "solana dex pools from the current trending + new-pools lists, 40+ days of history",
-    "dead_down_over_50pct_from_90d_high": 7,
+    "dead_down_over_50pct_from_90d_high": 10,
     "dead_down_over_90pct_from_90d_high": 0
   },
   "equity_curve": [
-    [
-      1792886400000,
-      1000.0
-    ],
-    [
-      1792972800000,
-      1000.0
-    ],
     [
       1793059200000,
       1000.0
@@ -229,116 +242,112 @@
     ],
     [
       1795564800000,
-      997.35
+      1000.0
     ],
     [
       1795651200000,
-      1031.3
+      1000.0
     ],
     [
       1795737600000,
-      982.01
+      997.35
     ],
     [
       1795824000000,
-      973.85
+      988.92
     ],
     [
       1795910400000,
-      1056.26
+      1230.82
     ],
     [
       1795996800000,
-      1151.6
+      1333.44
     ],
     [
       1796083200000,
-      1376.73
+      1964.85
     ],
     [
       1796169600000,
-      1473.31
+      1951.74
     ],
     [
       1796256000000,
-      4709.77
+      1917.12
     ],
     [
       1796342400000,
-      3074.63
+      2680.82
     ],
     [
       1796428800000,
-      2121.08
+      2507.29
     ],
     [
       1796515200000,
-      3216.63
+      2608.36
     ],
     [
       1796601600000,
-      2493.57
+      2618.47
     ],
     [
       1796688000000,
-      2182.42
+      2485.11
     ],
     [
       1796774400000,
-      2170.14
+      2183.47
     ]
   ],
   "sol_bnh_curve": [
     1000.0,
-    995.19,
-    999.58,
-    1010.62,
-    943.04,
-    950.73,
-    942.46,
-    933.2,
-    907.18,
-    916.44,
-    943.42,
-    881.38,
-    889.56,
-    886.02,
-    853.54,
-    855.42,
-    822.51,
-    822.22,
-    806.38,
-    772.97,
-    693.79,
-    718.18,
-    706.42,
-    742.03,
-    726.55,
-    721.72,
-    679.14,
-    693.43,
-    697.41,
-    711.12,
-    687.63,
-    695.17,
-    701.01,
-    707.08,
-    695.94,
-    704.49,
-    715.88,
-    715.24,
-    695.93,
-    679.49,
-    568.34,
-    558.81,
-    603.99,
-    584.39,
-    589.54,
-    588.06
+    1011.04,
+    943.44,
+    951.13,
+    942.85,
+    933.59,
+    907.56,
+    916.82,
+    943.82,
+    881.74,
+    889.93,
+    886.39,
+    853.89,
+    855.78,
+    822.86,
+    822.56,
+    806.72,
+    773.29,
+    694.08,
+    718.48,
+    706.71,
+    742.34,
+    726.86,
+    722.03,
+    679.42,
+    693.71,
+    697.7,
+    711.41,
+    687.92,
+    695.46,
+    701.3,
+    707.37,
+    696.23,
+    704.79,
+    716.17,
+    715.54,
+    696.22,
+    679.78,
+    568.57,
+    559.04,
+    604.24,
+    584.63,
+    589.78,
+    588.3
   ],
   "dates": [
-    1792886400000,
-    1792972800000,
     1793059200000,
     1793145600000,
     1793232000000,

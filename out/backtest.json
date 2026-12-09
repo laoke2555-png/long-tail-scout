@@ -1,67 +1,67 @@
 {
   "result": {
-    "run_at": "2026-12-09T07:09:31Z",
+    "run_at": "2026-12-09T23:19:01Z",
     "window_days": 90,
     "universe": [
       {
         "id": "pancakeswap-token",
         "symbol": "CAKE",
         "name": "PancakeSwap",
-        "market_cap_usd": 419774109.0
+        "market_cap_usd": 429825949.0
       },
       {
         "id": "starknet",
         "symbol": "STRK",
         "name": "Starknet",
-        "market_cap_usd": 351200748.0
+        "market_cap_usd": 345495959.0
       },
       {
         "id": "pyth-network",
         "symbol": "PYTH",
         "name": "Pyth Network",
-        "market_cap_usd": 318850558.0
+        "market_cap_usd": 328474358.0
       },
       {
         "id": "raydium",
         "symbol": "RAY",
         "name": "Raydium",
-        "market_cap_usd": 315947408.0
+        "market_cap_usd": 322420113.0
       },
       {
         "id": "spx6900",
         "symbol": "SPX",
         "name": "SPX6900",
-        "market_cap_usd": 232633271.0
+        "market_cap_usd": 242676835.0
       },
       {
         "id": "official-trump",
         "symbol": "TRUMP",
         "name": "Official Trump",
-        "market_cap_usd": 219082724.0
+        "market_cap_usd": 229694517.0
       },
       {
         "id": "olympus",
         "symbol": "OHM",
         "name": "Olympus",
-        "market_cap_usd": 212290733.0
+        "market_cap_usd": 218526348.0
       },
       {
         "id": "pudgy-penguins",
         "symbol": "PENGU",
         "name": "Pudgy Penguins",
-        "market_cap_usd": 208739379.0
-      },
-      {
-        "id": "grass",
-        "symbol": "GRASS",
-        "name": "Grass",
-        "market_cap_usd": 205259262.0
+        "market_cap_usd": 208025353.0
       },
       {
         "id": "world-liberty-financial",
         "symbol": "WLFI",
         "name": "World Liberty Financial",
-        "market_cap_usd": 194407136.0
+        "market_cap_usd": 204996169.0
+      },
+      {
+        "id": "grass",
+        "symbol": "GRASS",
+        "name": "Grass",
+        "market_cap_usd": 202704031.0
       }
     ],
     "universe_size": 10,
