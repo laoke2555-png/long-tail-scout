@@ -101,7 +101,8 @@ mint address — the `solana_` prefix in pool relationships 404s), and
 ## Status
 
 Working end-to-end with the Analyst API key (verified 2026-12-09, live
-CoinGecko data, Pro host). Latest keyed scan (2026-12-09 15:05 UTC):
-20 trending pools, 11 picks; paper ledger $1,200 in, marked +0.6%.
-Still to do before submission: public GitHub repo, 3-minute demo
-video, and the submission itself (deadline 2026-12-15 23:59 UTC).
+CoinGecko data, Pro host). Latest keyed scan (2026-12-09 23:19 UTC):
+20 trending pools, 13 picks; paper ledger $2,300 in, marked −2.9%
+(−$66.77; RUMORS fell 77% in hours). Demo video (`demo-video.mp4`)
+and screenshots (`out/screenshots/`) are ready locally; still to do:
+the Superteam submission itself (deadline 2026-12-15 23:59 UTC).
