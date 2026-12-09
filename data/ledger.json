@@ -1,0 +1,152 @@
+{
+  "created": "2026-12-09T05:56:16Z",
+  "positions": [
+    {
+      "opened_at": "2026-12-09T05:55:40Z",
+      "pool_id": "solana_AYzvYWV6Q2pHWs18JRAesCZUzxRp6JVg8WavWbVmk1Gs",
+      "pool_address": "AYzvYWV6Q2pHWs18JRAesCZUzxRp6JVg8WavWbVmk1Gs",
+      "name": "SANTAHAT / SOL",
+      "entry_price_usd": 9.054877740811338e-05,
+      "notional_usd": 100.0,
+      "score_at_entry": 53.6,
+      "status": "flagged",
+      "last_price_usd": 9.144363362130135e-05,
+      "last_seen_at": "2026-12-09T07:06:05Z",
+      "flags": [
+        "DISTRESS"
+      ]
+    },
+    {
+      "opened_at": "2026-12-09T05:55:40Z",
+      "pool_id": "solana_Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "pool_address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "name": "CLAUDIA / SOL",
+      "entry_price_usd": 0.014136265882809633,
+      "notional_usd": 100.0,
+      "score_at_entry": 53.1,
+      "status": "open",
+      "last_price_usd": 0.01566511257234315,
+      "last_seen_at": "2026-12-09T07:09:31Z"
+    },
+    {
+      "opened_at": "2026-12-09T05:55:40Z",
+      "pool_id": "solana_FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza",
+      "pool_address": "FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza",
+      "name": "SPCX / USDC",
+      "entry_price_usd": 132.14170055302165,
+      "notional_usd": 100.0,
+      "score_at_entry": 52.6,
+      "status": "open",
+      "last_price_usd": 132.12230077240727,
+      "last_seen_at": "2026-12-09T07:09:31Z"
+    },
+    {
+      "opened_at": "2026-12-09T05:55:40Z",
+      "pool_id": "solana_3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN",
+      "pool_address": "3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN",
+      "name": "ETCHY / SOL",
+      "entry_price_usd": 0.0028588981716473442,
+      "notional_usd": 100.0,
+      "score_at_entry": 52.1,
+      "status": "open",
+      "last_price_usd": 0.0028266028072575005,
+      "last_seen_at": "2026-12-09T07:09:31Z"
+    },
+    {
+      "opened_at": "2026-12-09T05:55:40Z",
+      "pool_id": "solana_HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
+      "pool_address": "HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
+      "name": "CATE / SOL",
+      "entry_price_usd": 0.020418290959070565,
+      "notional_usd": 100.0,
+      "score_at_entry": 49.9,
+      "status": "open",
+      "last_price_usd": 0.0203674136513002,
+      "last_seen_at": "2026-12-09T07:09:31Z"
+    },
+    {
+      "opened_at": "2026-12-09T05:55:40Z",
+      "pool_id": "solana_zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "name": "STONK / SOL",
+      "entry_price_usd": 0.05421732717537577,
+      "notional_usd": 100.0,
+      "score_at_entry": 49.0,
+      "status": "open",
+      "last_price_usd": 0.055959930761626454,
+      "last_seen_at": "2026-12-09T07:09:31Z"
+    },
+    {
+      "opened_at": "2026-12-09T05:55:40Z",
+      "pool_id": "solana_AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg",
+      "pool_address": "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg",
+      "name": "STONK / SOL",
+      "entry_price_usd": 0.05404717495638942,
+      "notional_usd": 100.0,
+      "score_at_entry": 49.0,
+      "status": "open",
+      "last_price_usd": 0.055863994881597774,
+      "last_seen_at": "2026-12-09T07:09:31Z"
+    },
+    {
+      "opened_at": "2026-12-09T05:55:40Z",
+      "pool_id": "solana_Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+      "pool_address": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+      "name": "mihao / SOL",
+      "entry_price_usd": 0.002904436635293665,
+      "notional_usd": 100.0,
+      "score_at_entry": 47.1,
+      "status": "open",
+      "last_price_usd": 0.002891198019844507,
+      "last_seen_at": "2026-12-09T07:09:31Z"
+    },
+    {
+      "opened_at": "2026-12-09T05:55:40Z",
+      "pool_id": "solana_GjvW8JQSpKG5ogjyD3zozfaeJSShTajS5ZFrexT8L12k",
+      "pool_address": "GjvW8JQSpKG5ogjyD3zozfaeJSShTajS5ZFrexT8L12k",
+      "name": "AVA / SOL",
+      "entry_price_usd": 0.007772262888208416,
+      "notional_usd": 100.0,
+      "score_at_entry": 46.7,
+      "status": "open",
+      "last_price_usd": 0.007791505555413131,
+      "last_seen_at": "2026-12-09T07:09:31Z"
+    },
+    {
+      "opened_at": "2026-12-09T05:55:40Z",
+      "pool_id": "solana_B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
+      "pool_address": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
+      "name": "ACT / SOL",
+      "entry_price_usd": 0.011735529766658094,
+      "notional_usd": 100.0,
+      "score_at_entry": 46.7,
+      "status": "open",
+      "last_price_usd": 0.011629034584072651,
+      "last_seen_at": "2026-12-09T07:09:31Z"
+    },
+    {
+      "opened_at": "2026-12-09T07:06:05Z",
+      "pool_id": "solana_8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW",
+      "pool_address": "8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW",
+      "name": "LAURA / WBTC",
+      "entry_price_usd": 0.0002802364831536721,
+      "notional_usd": 100.0,
+      "score_at_entry": 57.6,
+      "status": "open",
+      "last_price_usd": 0.0002891745723907785,
+      "last_seen_at": "2026-12-09T07:09:31Z"
+    },
+    {
+      "opened_at": "2026-12-09T07:06:05Z",
+      "pool_id": "solana_J7SLUMCEDcFBZiXsJs2LzxNMhsW7Na4ywKEVLqyVhqvi",
+      "pool_address": "J7SLUMCEDcFBZiXsJs2LzxNMhsW7Na4ywKEVLqyVhqvi",
+      "name": "LIANG / SOL",
+      "entry_price_usd": 0.0001864710037484194,
+      "notional_usd": 100.0,
+      "score_at_entry": 52.1,
+      "status": "open",
+      "last_price_usd": 0.0001908331103377941,
+      "last_seen_at": "2026-12-09T07:09:31Z"
+    }
+  ]
+}
