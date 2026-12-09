@@ -1,6 +1,6 @@
 # Scout brief: STONK / SOL
 
-Scored 2026-12-09T07:09:31Z from CoinGecko data fetched 2026-12-09T07:09:25Z. Score **49.4/100** (PICK).
+Scored 2026-12-09T23:17:12Z from CoinGecko data fetched 2026-12-09T07:09:25Z. Score **49.4/100** (PICK).
 
 ## Numbers (source: CoinGecko API, trending pools)
 
@@ -9,7 +9,7 @@ Scored 2026-12-09T07:09:31Z from CoinGecko data fetched 2026-12-09T07:09:25Z. Sc
 - Liquidity (reserves): $480,151; 24h volume: $859,987
 - Price change: 1h +2.6%, 6h +0.3%, 24h +6.9%
 - 24h transactions: 3825 buys / 3845 sells, 1904 unique traders
-- Pool age: 2852.3h (created 2026-08-12T10:51:40Z)
+- Pool age: 2868.4h (created 2026-08-12T10:51:40Z)
 - Score components: momentum 26.0, liquidity 89.4, turnover 17.9, participation 82.0, buy pressure 49.9
 - Pool: https://www.geckoterminal.com/solana/pools/zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX
 

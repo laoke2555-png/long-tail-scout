@@ -1,6 +1,6 @@
 # Scout brief: LAURA / WBTC
 
-Scored 2026-12-09T07:09:31Z from CoinGecko data fetched 2026-12-09T07:09:25Z. Score **57.9/100** (PICK).
+Scored 2026-12-09T23:17:12Z from CoinGecko data fetched 2026-12-09T07:09:25Z. Score **57.9/100** (PICK).
 
 ## Numbers (source: CoinGecko API, trending pools)
 
@@ -9,7 +9,7 @@ Scored 2026-12-09T07:09:31Z from CoinGecko data fetched 2026-12-09T07:09:25Z. Sc
 - Liquidity (reserves): $49,277; 24h volume: $548,015
 - Price change: 1h -5.1%, 6h +7.4%, 24h +55.1%
 - 24h transactions: 3884 buys / 3233 sells, 1787 unique traders
-- Pool age: 84.6h (created 2026-12-05T18:30:36Z)
+- Pool age: 100.8h (created 2026-12-05T18:30:36Z)
 - Score components: momentum 32.2, liquidity 56.4, turnover 100, participation 81.3, buy pressure 54.6
 - Pool: https://www.geckoterminal.com/solana/pools/8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW
 

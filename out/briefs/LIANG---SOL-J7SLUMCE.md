@@ -1,6 +1,6 @@
 # Scout brief: LIANG / SOL
 
-Scored 2026-12-09T07:09:31Z from CoinGecko data fetched 2026-12-09T07:09:25Z. Score **52.2/100** (PICK).
+Scored 2026-12-09T23:17:12Z from CoinGecko data fetched 2026-12-09T07:09:25Z. Score **52.2/100** (PICK).
 
 ## Numbers (source: CoinGecko API, trending pools)
 
@@ -9,7 +9,7 @@ Scored 2026-12-09T07:09:31Z from CoinGecko data fetched 2026-12-09T07:09:25Z. Sc
 - Liquidity (reserves): $32,553; 24h volume: $1,069,888
 - Price change: 1h +6.5%, 6h -45.6%, 24h -39.9%
 - 24h transactions: 10907 buys / 10547 sells, 4189 unique traders
-- Pool age: 150.0h (created 2026-12-03T01:07:50Z)
+- Pool age: 166.2h (created 2026-12-03T01:07:50Z)
 - Score components: momentum 16.9, liquidity 50.4, turnover 100, participation 90.6, buy pressure 50.8
 - Pool: https://www.geckoterminal.com/solana/pools/J7SLUMCEDcFBZiXsJs2LzxNMhsW7Na4ywKEVLqyVhqvi
 

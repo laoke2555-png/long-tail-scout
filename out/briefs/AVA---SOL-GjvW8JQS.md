@@ -1,6 +1,6 @@
 # Scout brief: AVA / SOL
 
-Scored 2026-12-09T07:09:31Z from CoinGecko data fetched 2026-12-09T07:09:25Z. Score **46.2/100** (PICK).
+Scored 2026-12-09T23:17:12Z from CoinGecko data fetched 2026-12-09T07:09:25Z. Score **46.2/100** (PICK).
 
 ## Numbers (source: CoinGecko API, trending pools)
 
@@ -9,7 +9,7 @@ Scored 2026-12-09T07:09:31Z from CoinGecko data fetched 2026-12-09T07:09:25Z. Sc
 - Liquidity (reserves): $954,678; 24h volume: $722,805
 - Price change: 1h -1.4%, 6h -4.2%, 24h -9.4%
 - 24h transactions: 3975 buys / 4316 sells, 410 unique traders
-- Pool age: 18132.1h (created 2024-11-13T19:03:45Z)
+- Pool age: 18148.2h (created 2024-11-13T19:03:45Z)
 - Score components: momentum 23.4, liquidity 99.3, turnover 7.6, participation 65.3, buy pressure 47.9
 - Pool: https://www.geckoterminal.com/solana/pools/GjvW8JQSpKG5ogjyD3zozfaeJSShTajS5ZFrexT8L12k
 

@@ -1,21 +1,21 @@
 # Scout brief: CLAUDIA / SOL
 
-Scored 2026-12-09T07:09:31Z from CoinGecko data fetched 2026-12-09T07:09:25Z. Score **53.4/100** (PICK).
+Scored 2026-12-09T23:19:01Z from CoinGecko data fetched 2026-12-09T23:18:56Z. Score **50.9/100** (PICK).
 
 ## Numbers (source: CoinGecko API, trending pools)
 
-- Price: $0.015665 USD
-- Market cap: $14,679,555; FDV: $14,679,555
-- Liquidity (reserves): $578,303; 24h volume: $1,541,924
-- Price change: 1h +4.4%, 6h +11.2%, 24h +14.6%
-- 24h transactions: 7250 buys / 6473 sells, 3632 unique traders
-- Pool age: 1517.4h (created 2026-10-07T01:44:30Z)
-- Score components: momentum 27.9, liquidity 92.1, turnover 26.7, participation 89.0, buy pressure 52.8
+- Price: $0.013665 USD
+- Market cap: $12,930,114; FDV: $12,930,114
+- Liquidity (reserves): $552,958; 24h volume: $1,179,995
+- Price change: 1h +0.9%, 6h -3.4%, 24h -5.3%
+- 24h transactions: 5892 buys / 5379 sells, 3171 unique traders
+- Pool age: 1533.6h (created 2026-10-07T01:44:30Z)
+- Score components: momentum 24.1, liquidity 91.4, turnover 21.3, participation 87.5, buy pressure 52.3
 - Pool: https://www.geckoterminal.com/solana/pools/Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr
 
 ## Why it scored this way
 
-Strongest components: liquidity (92.1), participation (89.0). Momentum is capped, so a single-day spike cannot carry the score alone; liquidity and participation have to agree with it.
+Strongest components: liquidity (91.4), participation (87.5). Momentum is capped, so a single-day spike cannot carry the score alone; liquidity and participation have to agree with it.
 
 ## Risks — read before acting
 

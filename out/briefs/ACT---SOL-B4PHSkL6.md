@@ -1,6 +1,6 @@
 # Scout brief: ACT / SOL
 
-Scored 2026-12-09T07:09:31Z from CoinGecko data fetched 2026-12-09T07:09:25Z. Score **45.8/100** (PICK).
+Scored 2026-12-09T23:17:12Z from CoinGecko data fetched 2026-12-09T07:09:25Z. Score **45.8/100** (PICK).
 
 ## Numbers (source: CoinGecko API, trending pools)
 
@@ -9,7 +9,7 @@ Scored 2026-12-09T07:09:31Z from CoinGecko data fetched 2026-12-09T07:09:25Z. Sc
 - Liquidity (reserves): $1,215,125; 24h volume: $465,054
 - Price change: 1h +0.3%, 6h +0.3%, 24h +4.1%
 - 24h transactions: 2714 buys / 3063 sells, 291 unique traders
-- Pool age: 18739.5h (created 2024-10-19T11:36:39Z)
+- Pool age: 18755.7h (created 2024-10-19T11:36:39Z)
 - Score components: momentum 25.6, liquidity 100, turnover 3.8, participation 61.6, buy pressure 47.0
 - Pool: https://www.geckoterminal.com/solana/pools/B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX
 

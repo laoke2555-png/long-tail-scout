@@ -1,21 +1,21 @@
 # Scout brief: STONK / SOL
 
-Scored 2026-12-09T07:09:31Z from CoinGecko data fetched 2026-12-09T07:09:25Z. Score **49.7/100** (PICK).
+Scored 2026-12-09T23:19:01Z from CoinGecko data fetched 2026-12-09T23:18:56Z. Score **51.0/100** (PICK).
 
 ## Numbers (source: CoinGecko API, trending pools)
 
-- Price: $0.055864 USD
-- Market cap: $41,937,415; FDV: $41,936,454
-- Liquidity (reserves): $938,352; 24h volume: $1,006,780
-- Price change: 1h +2.1%, 6h -1.6%, 24h +6.7%
-- 24h transactions: 2393 buys / 2448 sells, 1379 unique traders
-- Pool age: 3027.2h (created 2026-08-05T03:58:13Z)
-- Score components: momentum 25.8, liquidity 99.1, turnover 10.7, participation 78.5, buy pressure 49.4
+- Price: $0.064482 USD
+- Market cap: $48,912,554; FDV: $48,909,166
+- Liquidity (reserves): $1,031,646; 24h volume: $1,348,546
+- Price change: 1h +2.0%, 6h +4.6%, 24h +14.5%
+- 24h transactions: 2572 buys / 2369 sells, 1323 unique traders
+- Pool age: 3043.3h (created 2026-08-05T03:58:13Z)
+- Score components: momentum 27.3, liquidity 100, turnover 13.1, participation 78.0, buy pressure 52.1
 - Pool: https://www.geckoterminal.com/solana/pools/AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg
 
 ## Why it scored this way
 
-Strongest components: liquidity (99.1), participation (78.5). Momentum is capped, so a single-day spike cannot carry the score alone; liquidity and participation have to agree with it.
+Strongest components: liquidity (100), participation (78.0). Momentum is capped, so a single-day spike cannot carry the score alone; liquidity and participation have to agree with it.
 
 ## Risks — read before acting
 

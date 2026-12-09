@@ -1,6 +1,6 @@
 # Scout brief: SPCX / USDC
 
-Scored 2026-12-09T07:09:31Z from CoinGecko data fetched 2026-12-09T07:09:25Z. Score **52.4/100** (PICK).
+Scored 2026-12-09T23:17:12Z from CoinGecko data fetched 2026-12-09T07:09:25Z. Score **52.4/100** (PICK).
 
 ## Numbers (source: CoinGecko API, trending pools)
 
@@ -9,7 +9,7 @@ Scored 2026-12-09T07:09:31Z from CoinGecko data fetched 2026-12-09T07:09:25Z. Sc
 - Liquidity (reserves): $2,361,448; 24h volume: $3,817,322
 - Price change: 1h +0.1%, 6h -1.9%, 24h +1.4%
 - 24h transactions: 20134 buys / 23020 sells, 6276 unique traders
-- Pool age: 4311.2h (created 2026-06-12T15:57:12Z)
+- Pool age: 4327.3h (created 2026-06-12T15:57:12Z)
 - Score components: momentum 25.0, liquidity 100, turnover 16.2, participation 94.9, buy pressure 46.7
 - Pool: https://www.geckoterminal.com/solana/pools/FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza
 

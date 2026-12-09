@@ -1,21 +1,21 @@
 # Scout brief: CATE / SOL
 
-Scored 2026-12-09T07:09:31Z from CoinGecko data fetched 2026-12-09T07:09:25Z. Score **50.0/100** (PICK).
+Scored 2026-12-09T23:19:01Z from CoinGecko data fetched 2026-12-09T23:18:56Z. Score **49.4/100** (PICK).
 
 ## Numbers (source: CoinGecko API, trending pools)
 
-- Price: $0.020367 USD
-- Market cap: $19,410,824; FDV: $19,406,042
-- Liquidity (reserves): $1,286,986; 24h volume: $498,926
-- Price change: 1h -0.8%, 6h +2.3%, 24h +6.4%
-- 24h transactions: 2611 buys / 2013 sells, 1424 unique traders
-- Pool age: 3254.6h (created 2026-07-26T16:32:43Z)
-- Score components: momentum 25.9, liquidity 100, turnover 3.9, participation 78.8, buy pressure 56.5
+- Price: $0.020189 USD
+- Market cap: $19,469,902; FDV: $19,465,105
+- Liquidity (reserves): $1,310,876; 24h volume: $497,998
+- Price change: 1h -0.1%, 6h -3.9%, 24h -2.2%
+- 24h transactions: 2428 buys / 1759 sells, 1215 unique traders
+- Pool age: 3270.8h (created 2026-07-26T16:32:43Z)
+- Score components: momentum 24.4, liquidity 100, turnover 3.8, participation 77.1, buy pressure 58.0
 - Pool: https://www.geckoterminal.com/solana/pools/HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3
 
 ## Why it scored this way
 
-Strongest components: liquidity (100), participation (78.8). Momentum is capped, so a single-day spike cannot carry the score alone; liquidity and participation have to agree with it.
+Strongest components: liquidity (100), participation (77.1). Momentum is capped, so a single-day spike cannot carry the score alone; liquidity and participation have to agree with it.
 
 ## Risks — read before acting
 

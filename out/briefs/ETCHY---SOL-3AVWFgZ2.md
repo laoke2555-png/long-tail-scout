@@ -1,6 +1,6 @@
 # Scout brief: ETCHY / SOL
 
-Scored 2026-12-09T07:09:31Z from CoinGecko data fetched 2026-12-09T07:09:25Z. Score **52.2/100** (PICK).
+Scored 2026-12-09T23:17:12Z from CoinGecko data fetched 2026-12-09T07:09:25Z. Score **52.2/100** (PICK).
 
 ## Numbers (source: CoinGecko API, trending pools)
 
@@ -9,7 +9,7 @@ Scored 2026-12-09T07:09:31Z from CoinGecko data fetched 2026-12-09T07:09:25Z. Sc
 - Liquidity (reserves): $171,730; 24h volume: $780,700
 - Price change: 1h -3.9%, 6h -26.6%, 24h +54.2%
 - 24h transactions: 2701 buys / 2287 sells, 1634 unique traders
-- Pool age: 442.6h (created 2026-11-20T20:35:34Z)
+- Pool age: 458.7h (created 2026-11-20T20:35:34Z)
 - Score components: momentum 29.6, liquidity 74.5, turnover 45.5, participation 80.3, buy pressure 54.1
 - Pool: https://www.geckoterminal.com/solana/pools/3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN
 
