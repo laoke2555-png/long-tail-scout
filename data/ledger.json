@@ -25,8 +25,8 @@
       "notional_usd": 100.0,
       "score_at_entry": 53.1,
       "status": "open",
-      "last_price_usd": 0.01566511257234315,
-      "last_seen_at": "2026-12-09T07:09:31Z"
+      "last_price_usd": 0.013665143842929378,
+      "last_seen_at": "2026-12-09T23:19:01Z"
     },
     {
       "opened_at": "2026-12-09T05:55:40Z",
@@ -36,9 +36,9 @@
       "entry_price_usd": 132.14170055302165,
       "notional_usd": 100.0,
       "score_at_entry": 52.6,
-      "status": "open",
+      "status": "unlisted",
       "last_price_usd": 132.12230077240727,
-      "last_seen_at": "2026-12-09T07:09:31Z"
+      "last_seen_at": "2026-12-09T23:17:12Z"
     },
     {
       "opened_at": "2026-12-09T05:55:40Z",
@@ -48,9 +48,9 @@
       "entry_price_usd": 0.0028588981716473442,
       "notional_usd": 100.0,
       "score_at_entry": 52.1,
-      "status": "open",
+      "status": "unlisted",
       "last_price_usd": 0.0028266028072575005,
-      "last_seen_at": "2026-12-09T07:09:31Z"
+      "last_seen_at": "2026-12-09T23:17:12Z"
     },
     {
       "opened_at": "2026-12-09T05:55:40Z",
@@ -61,8 +61,8 @@
       "notional_usd": 100.0,
       "score_at_entry": 49.9,
       "status": "open",
-      "last_price_usd": 0.0203674136513002,
-      "last_seen_at": "2026-12-09T07:09:31Z"
+      "last_price_usd": 0.02018910965688119,
+      "last_seen_at": "2026-12-09T23:19:01Z"
     },
     {
       "opened_at": "2026-12-09T05:55:40Z",
@@ -72,9 +72,9 @@
       "entry_price_usd": 0.05421732717537577,
       "notional_usd": 100.0,
       "score_at_entry": 49.0,
-      "status": "open",
+      "status": "unlisted",
       "last_price_usd": 0.055959930761626454,
-      "last_seen_at": "2026-12-09T07:09:31Z"
+      "last_seen_at": "2026-12-09T23:17:12Z"
     },
     {
       "opened_at": "2026-12-09T05:55:40Z",
@@ -85,8 +85,8 @@
       "notional_usd": 100.0,
       "score_at_entry": 49.0,
       "status": "open",
-      "last_price_usd": 0.055863994881597774,
-      "last_seen_at": "2026-12-09T07:09:31Z"
+      "last_price_usd": 0.06448238537559135,
+      "last_seen_at": "2026-12-09T23:19:01Z"
     },
     {
       "opened_at": "2026-12-09T05:55:40Z",
@@ -97,8 +97,8 @@
       "notional_usd": 100.0,
       "score_at_entry": 47.1,
       "status": "open",
-      "last_price_usd": 0.002891198019844507,
-      "last_seen_at": "2026-12-09T07:09:31Z"
+      "last_price_usd": 0.0027276612906136873,
+      "last_seen_at": "2026-12-09T23:19:01Z"
     },
     {
       "opened_at": "2026-12-09T05:55:40Z",
@@ -108,9 +108,9 @@
       "entry_price_usd": 0.007772262888208416,
       "notional_usd": 100.0,
       "score_at_entry": 46.7,
-      "status": "open",
+      "status": "unlisted",
       "last_price_usd": 0.007791505555413131,
-      "last_seen_at": "2026-12-09T07:09:31Z"
+      "last_seen_at": "2026-12-09T23:17:12Z"
     },
     {
       "opened_at": "2026-12-09T05:55:40Z",
@@ -120,9 +120,9 @@
       "entry_price_usd": 0.011735529766658094,
       "notional_usd": 100.0,
       "score_at_entry": 46.7,
-      "status": "open",
+      "status": "unlisted",
       "last_price_usd": 0.011629034584072651,
-      "last_seen_at": "2026-12-09T07:09:31Z"
+      "last_seen_at": "2026-12-09T23:17:12Z"
     },
     {
       "opened_at": "2026-12-09T07:06:05Z",
@@ -132,9 +132,9 @@
       "entry_price_usd": 0.0002802364831536721,
       "notional_usd": 100.0,
       "score_at_entry": 57.6,
-      "status": "open",
+      "status": "unlisted",
       "last_price_usd": 0.0002891745723907785,
-      "last_seen_at": "2026-12-09T07:09:31Z"
+      "last_seen_at": "2026-12-09T23:17:12Z"
     },
     {
       "opened_at": "2026-12-09T07:06:05Z",
@@ -144,9 +144,147 @@
       "entry_price_usd": 0.0001864710037484194,
       "notional_usd": 100.0,
       "score_at_entry": 52.1,
+      "status": "flagged",
+      "last_price_usd": 0.00017844226480070793,
+      "last_seen_at": "2026-12-09T23:19:01Z",
+      "flags": [
+        "DISTRESS"
+      ]
+    },
+    {
+      "opened_at": "2026-12-09T23:17:12Z",
+      "pool_id": "solana_FktzPPXejbQLNhbBQdqJyJbhmwMmcykzzMuLBpk5X7Gb",
+      "pool_address": "FktzPPXejbQLNhbBQdqJyJbhmwMmcykzzMuLBpk5X7Gb",
+      "name": "RUMORS / SOL",
+      "entry_price_usd": 0.0001443769566164573,
+      "notional_usd": 100.0,
+      "score_at_entry": 69.1,
+      "status": "flagged",
+      "last_price_usd": 3.346293491682232e-05,
+      "last_seen_at": "2026-12-09T23:19:01Z",
+      "flags": [
+        "DISTRESS"
+      ]
+    },
+    {
+      "opened_at": "2026-12-09T23:17:12Z",
+      "pool_id": "solana_SwXRqtT7AwkwfVJSrHKcXXbeHY8GX9J89Ciqyb2aSp8",
+      "pool_address": "SwXRqtT7AwkwfVJSrHKcXXbeHY8GX9J89Ciqyb2aSp8",
+      "name": "BITCAT / SOL",
+      "entry_price_usd": 0.0003554131708339885,
+      "notional_usd": 100.0,
+      "score_at_entry": 60.1,
+      "status": "unlisted",
+      "last_price_usd": 0.0003554131708339885,
+      "last_seen_at": "2026-12-09T23:17:12Z"
+    },
+    {
+      "opened_at": "2026-12-09T23:19:01Z",
+      "pool_id": "solana_3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD",
+      "pool_address": "3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD",
+      "name": "TripleT / SOL",
+      "entry_price_usd": 0.0027409301186392763,
+      "notional_usd": 100.0,
+      "score_at_entry": 51.5,
       "status": "open",
-      "last_price_usd": 0.0001908331103377941,
-      "last_seen_at": "2026-12-09T07:09:31Z"
+      "last_price_usd": 0.0027409301186392763,
+      "last_seen_at": "2026-12-09T23:19:01Z"
+    },
+    {
+      "opened_at": "2026-12-09T23:19:01Z",
+      "pool_id": "solana_A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+      "pool_address": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+      "name": "Punch / SOL",
+      "entry_price_usd": 0.0003134977321501022,
+      "notional_usd": 100.0,
+      "score_at_entry": 49.8,
+      "status": "open",
+      "last_price_usd": 0.0003134977321501022,
+      "last_seen_at": "2026-12-09T23:19:01Z"
+    },
+    {
+      "opened_at": "2026-12-09T23:19:01Z",
+      "pool_id": "solana_Fsh341BW29hKREf9tuWqKBXxRSXNV3752E7pgH4LPXqU",
+      "pool_address": "Fsh341BW29hKREf9tuWqKBXxRSXNV3752E7pgH4LPXqU",
+      "name": "GOLD / SOL",
+      "entry_price_usd": 0.0034386963532065575,
+      "notional_usd": 100.0,
+      "score_at_entry": 48.3,
+      "status": "open",
+      "last_price_usd": 0.0034386963532065575,
+      "last_seen_at": "2026-12-09T23:19:01Z"
+    },
+    {
+      "opened_at": "2026-12-09T23:19:01Z",
+      "pool_id": "solana_HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+      "pool_address": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+      "name": "JOB / SOL",
+      "entry_price_usd": 0.003401780754812653,
+      "notional_usd": 100.0,
+      "score_at_entry": 48.1,
+      "status": "open",
+      "last_price_usd": 0.003401780754812653,
+      "last_seen_at": "2026-12-09T23:19:01Z"
+    },
+    {
+      "opened_at": "2026-12-09T23:19:01Z",
+      "pool_id": "solana_58fzJMbX5PatnfJPqWWsqkVFPRKptkbb5r2vCw4Qq3z9",
+      "pool_address": "58fzJMbX5PatnfJPqWWsqkVFPRKptkbb5r2vCw4Qq3z9",
+      "name": "VINE / SOL",
+      "entry_price_usd": 0.006989444266333778,
+      "notional_usd": 100.0,
+      "score_at_entry": 47.5,
+      "status": "open",
+      "last_price_usd": 0.006989444266333778,
+      "last_seen_at": "2026-12-09T23:19:01Z"
+    },
+    {
+      "opened_at": "2026-12-09T23:19:01Z",
+      "pool_id": "solana_3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL",
+      "pool_address": "3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL",
+      "name": "Pois / SOL",
+      "entry_price_usd": 0.0014467788250498938,
+      "notional_usd": 100.0,
+      "score_at_entry": 47.2,
+      "status": "open",
+      "last_price_usd": 0.0014467788250498938,
+      "last_seen_at": "2026-12-09T23:19:01Z"
+    },
+    {
+      "opened_at": "2026-12-09T23:19:01Z",
+      "pool_id": "solana_Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+      "pool_address": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+      "name": "USELESS / SOL",
+      "entry_price_usd": 0.08094040511763916,
+      "notional_usd": 100.0,
+      "score_at_entry": 45.9,
+      "status": "open",
+      "last_price_usd": 0.08094040511763916,
+      "last_seen_at": "2026-12-09T23:19:01Z"
+    },
+    {
+      "opened_at": "2026-12-09T23:19:01Z",
+      "pool_id": "solana_B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+      "pool_address": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+      "name": "SI / NVDAx",
+      "entry_price_usd": 0.017815283862418423,
+      "notional_usd": 100.0,
+      "score_at_entry": 45.4,
+      "status": "open",
+      "last_price_usd": 0.017815283862418423,
+      "last_seen_at": "2026-12-09T23:19:01Z"
+    },
+    {
+      "opened_at": "2026-12-09T23:19:01Z",
+      "pool_id": "solana_Bzc9NZfMqkXR6fz1DBph7BDf9BroyEf6pnzESP7v5iiw",
+      "pool_address": "Bzc9NZfMqkXR6fz1DBph7BDf9BroyEf6pnzESP7v5iiw",
+      "name": "Fartcoin / SOL",
+      "entry_price_usd": 0.057318719272295135,
+      "notional_usd": 100.0,
+      "score_at_entry": 45.2,
+      "status": "open",
+      "last_price_usd": 0.057318719272295135,
+      "last_seen_at": "2026-12-09T23:19:01Z"
     }
   ]
 }
